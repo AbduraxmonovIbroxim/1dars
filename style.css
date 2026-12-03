@@ -1,0 +1,35 @@
+*{ 
+    margin: 0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+/*margin elementlarni tashqarida suturuktura uchun yoki boshqa tarafga harakatga ketirish*/
+div{
+width: 120px;/*uzunlik*/
+height: 120px;/*banlik*/
+background-color: green;/*orqa fon rangi*/
+margin: 20px;/*tashqari hari tarfga surli suriladi*/
+margin: 20px 0px 0px 0px;/*tapadan pasga*/
+margin: 0px 0px 0px 0px;
+margin-left: 110px;/*chapdan onga*/ 
+margin-right: -0px;/*pasdan tepagasurish*/
+margin-top: 100px;/*tepadan pasga*/
+margin: 200px;
+}
+/*paddng elemtlarni ichkar sutrkturasi  uchun va wiz haylarni tasir qiladi*/
+div{
+    padding: 20px;/*chkarlarnidan har taragasurlasuladi*/
+    padding: 20px 0px 0px 0px ;/*tepadan pasga surib yuborish*/
+    padding: 20px 20px 20px 0px;/*pasdan tepaga surib yuborish*/
+    padding: 0px 0px 0px 0px ;
+    padding-left: 40px ;/*chapdan onga surib yuburish*/
+    padding-right: 40px;/*ongdan surib yuboradi*/
+    margin:110px; /*chapdan onga surib yuborish uchun*/
+    margin-left: 0px;/*ongdan chabga sur yuborish uchn*/
+    margin-top: 100px;/*tepadan pasga surb yubori uchn*/
+    margin-top: 20px;/*pasdan tepaga surb yuborsh uchn*/
+    margin-right: 200px;/*elemetlarni onda chp gasurish uchn*/
+    margin-bottom: 500px;/*pasdan tepaga surish uchn*/
+    margin: 200px;
+}
+
